@@ -1,0 +1,12 @@
+.next
+.next-*
+node_modules
+dist
+out
+.workbuddy
+tmp
+.env
+.env.local
+.env.*.local
+*.log
+*.tsbuildinfo
